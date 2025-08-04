@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		G1H2I3J41A68108700A75B9A /* AINoteTakerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3J51A68108700A75B9A /* AINoteTakerApp.swift */; };
+		G1H2I3J61A68108700A75B9A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3J71A68108700A75B9A /* ContentView.swift */; };
+		G1H2I3J81A68108700A75B9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = G1H2I3J91A68108700A75B9A /* Assets.xcassets */; };
+		G1H2I3JA1A68108700A75B9A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = G1H2I3JB1A68108700A75B9A /* Preview Assets.xcassets */; };
+		G1H2I3JC1A68108700A75B9A /* Recording.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JD1A68108700A75B9A /* Recording.swift */; };
+		G1H2I3JE1A68108700A75B9A /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JF1A68108700A75B9A /* User.swift */; };
+		G1H2I3JG1A68108700A75B9A /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JH1A68108700A75B9A /* AuthManager.swift */; };
+		G1H2I3JI1A68108700A75B9A /* RecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JJ1A68108700A75B9A /* RecordingManager.swift */; };
+		G1H2I3JK1A68108700A75B9A /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JL1A68108700A75B9A /* MainTabView.swift */; };
+		G1H2I3JM1A68108700A75B9A /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JN1A68108700A75B9A /* AuthView.swift */; };
+		G1H2I3JO1A68108700A75B9A /* EmailConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JP1A68108700A75B9A /* EmailConfirmationView.swift */; };
+		G1H2I3JQ1A68108700A75B9A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JR1A68108700A75B9A /* HomeView.swift */; };
+		G1H2I3JS1A68108700A75B9A /* RecordingsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JT1A68108700A75B9A /* RecordingsListView.swift */; };
+		G1H2I3JU1A68108700A75B9A /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JV1A68108700A75B9A /* RecordingView.swift */; };
+		G1H2I3JW1A68108700A75B9A /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JX1A68108700A75B9A /* TranscriptView.swift */; };
+		G1H2I3JY1A68108700A75B9A /* WaveformVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3JZ1A68108700A75B9A /* WaveformVisualizerView.swift */; };
+		G1H2I3K01A68108700A75B9A /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3K11A68108700A75B9A /* ProfileView.swift */; };
+		G1H2I3K21A68108700A75B9A /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = G1H2I3K31A68108700A75B9A /* ExportView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		G1H2I3K41A680F5B00A75B9A /* AINoteTaker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AINoteTaker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		G1H2I3J51A68108700A75B9A /* AINoteTakerApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AINoteTakerApp.swift; path = AINoteTaker/AINoteTakerApp.swift; sourceTree = "<group>"; };
+		G1H2I3J71A68108700A75B9A /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = AINoteTaker/ContentView.swift; sourceTree = "<group>"; };
+		G1H2I3J91A68108700A75B9A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = AINoteTaker/Assets.xcassets; sourceTree = "<group>"; };
+		G1H2I3JB1A68108700A75B9A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Preview Assets.xcassets"; path = "AINoteTaker/Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
+		G1H2I3JD1A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = AINoteTaker/Info.plist; sourceTree = "<group>"; };
+		G1H2I3JD1A68108700A75B9A /* Recording.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Recording.swift; path = AINoteTaker/Models/Recording.swift; sourceTree = "<group>"; };
+		G1H2I3JF1A68108700A75B9A /* User.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = User.swift; path = AINoteTaker/Models/User.swift; sourceTree = "<group>"; };
+		G1H2I3JH1A68108700A75B9A /* AuthManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AuthManager.swift; path = AINoteTaker/Managers/AuthManager.swift; sourceTree = "<group>"; };
+		G1H2I3JJ1A68108700A75B9A /* RecordingManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RecordingManager.swift; path = AINoteTaker/Managers/RecordingManager.swift; sourceTree = "<group>"; };
+		G1H2I3JL1A68108700A75B9A /* MainTabView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = AINoteTaker/Views/MainTabView.swift; sourceTree = "<group>"; };
+		G1H2I3JN1A68108700A75B9A /* AuthView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AuthView.swift; path = AINoteTaker/Views/Auth/AuthView.swift; sourceTree = "<group>"; };
+		G1H2I3JP1A68108700A75B9A /* EmailConfirmationView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = EmailConfirmationView.swift; path = AINoteTaker/Views/Auth/EmailConfirmationView.swift; sourceTree = "<group>"; };
+		G1H2I3JR1A68108700A75B9A /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = HomeView.swift; path = AINoteTaker/Views/Home/HomeView.swift; sourceTree = "<group>"; };
+		G1H2I3JT1A68108700A75B9A /* RecordingsListView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RecordingsListView.swift; path = AINoteTaker/Views/Recordings/RecordingsListView.swift; sourceTree = "<group>"; };
+		G1H2I3JV1A68108700A75B9A /* RecordingView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RecordingView.swift; path = AINoteTaker/Views/Recording/RecordingView.swift; sourceTree = "<group>"; };
+		G1H2I3JX1A68108700A75B9A /* TranscriptView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = TranscriptView.swift; path = AINoteTaker/Views/Transcript/TranscriptView.swift; sourceTree = "<group>"; };
+		G1H2I3JZ1A68108700A75B9A /* WaveformVisualizerView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = WaveformVisualizerView.swift; path = AINoteTaker/Views/Components/WaveformVisualizerView.swift; sourceTree = "<group>"; };
+		G1H2I3K11A68108700A75B9A /* ProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProfileView.swift; path = AINoteTaker/Views/Profile/ProfileView.swift; sourceTree = "<group>"; };
+		G1H2I3K31A68108700A75B9A /* ExportView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ExportView.swift; path = AINoteTaker/Views/Export/ExportView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		G1H2I3K51A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G1H2I3K61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3K71A68108700A75B9A /* AINoteTaker */,
+				G1H2I3K81A601CBA00E9B192 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G1H2I3K71A68108700A75B9A /* AINoteTaker */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3J51A68108700A75B9A /* AINoteTakerApp.swift */,
+				G1H2I3J71A68108700A75B9A /* ContentView.swift */,
+				G1H2I3J91A68108700A75B9A /* Assets.xcassets */,
+				G1H2I3JB1A68108700A75B9A /* Preview Assets.xcassets */,
+				G1H2I3JD1A68108700A75B9A /* Info.plist */,
+				G1H2I3K91A68108700A75B9A /* Models */,
+				G1H2I3KA1A68108700A75B9A /* Managers */,
+				G1H2I3KB1A68108700A75B9A /* Views */,
+			);
+			path = AINoteTaker;
+			sourceTree = "<group>";
+		};
+		G1H2I3K91A68108700A75B9A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JD1A68108700A75B9A /* Recording.swift */,
+				G1H2I3JF1A68108700A75B9A /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G1H2I3KA1A68108700A75B9A /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JH1A68108700A75B9A /* AuthManager.swift */,
+				G1H2I3JJ1A68108700A75B9A /* RecordingManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		G1H2I3KB1A68108700A75B9A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JL1A68108700A75B9A /* MainTabView.swift */,
+				G1H2I3KC1A68108700A75B9A /* Auth */,
+				G1H2I3KD1A68108700A75B9A /* Home */,
+				G1H2I3KE1A68108700A75B9A /* Recordings */,
+				G1H2I3KF1A68108700A75B9A /* Recording */,
+				G1H2I3KG1A68108700A75B9A /* Transcript */,
+				G1H2I3KH1A68108700A75B9A /* Components */,
+				G1H2I3KI1A68108700A75B9A /* Profile */,
+				G1H2I3KJ1A68108700A75B9A /* Export */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G1H2I3KC1A68108700A75B9A /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JN1A68108700A75B9A /* AuthView.swift */,
+				G1H2I3JP1A68108700A75B9A /* EmailConfirmationView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		G1H2I3KD1A68108700A75B9A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JR1A68108700A75B9A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		G1H2I3KE1A68108700A75B9A /* Recordings */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JT1A68108700A75B9A /* RecordingsListView.swift */,
+			);
+			path = Recordings;
+			sourceTree = "<group>";
+		};
+		G1H2I3KF1A68108700A75B9A /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JV1A68108700A75B9A /* RecordingView.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		G1H2I3KG1A68108700A75B9A /* Transcript */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JX1A68108700A75B9A /* TranscriptView.swift */,
+			);
+			path = Transcript;
+			sourceTree = "<group>";
+		};
+		G1H2I3KH1A68108700A75B9A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3JZ1A68108700A75B9A /* WaveformVisualizerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G1H2I3KI1A68108700A75B9A /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3K11A68108700A75B9A /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		G1H2I3KJ1A68108700A75B9A /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3K31A68108700A75B9A /* ExportView.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		G1H2I3K81A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				G1H2I3K41A680F5B00A75B9A /* AINoteTaker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		G1H2I3KK1A680F5B00A75B9A /* AINoteTaker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = G1H2I3KL1A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "AINoteTaker" */;
+			buildPhases = (
+				G1H2I3KM1A680F5B00A75B9A /* Sources */,
+				G1H2I3K51A680F5B00A75B9A /* Frameworks */,
+				G1H2I3KN1A680F5B00A75B9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AINoteTaker;
+			productName = AINoteTaker;
+			productReference = G1H2I3K41A680F5B00A75B9A /* AINoteTaker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		G1H2I3KO1A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					G1H2I3KK1A680F5B00A75B9A = {
+						CreatedOnToolsVersion = 12.1;
+					};
+				};
+			};
+			buildConfigurationList = G1H2I3KP1A601CBA00E9B192 /* Build configuration list for PBXProject "AINoteTaker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G1H2I3K61A601CBA00E9B192;
+			productRefGroup = G1H2I3K81A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				G1H2I3KK1A680F5B00A75B9A /* AINoteTaker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		G1H2I3KN1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				G1H2I3JA1A68108700A75B9A /* Preview Assets.xcassets in Resources */,
+				G1H2I3J81A68108700A75B9A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		G1H2I3KM1A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				G1H2I3J61A68108700A75B9A /* ContentView.swift in Sources */,
+				G1H2I3J41A68108700A75B9A /* AINoteTakerApp.swift in Sources */,
+				G1H2I3JC1A68108700A75B9A /* Recording.swift in Sources */,
+				G1H2I3JE1A68108700A75B9A /* User.swift in Sources */,
+				G1H2I3JG1A68108700A75B9A /* AuthManager.swift in Sources */,
+				G1H2I3JI1A68108700A75B9A /* RecordingManager.swift in Sources */,
+				G1H2I3JK1A68108700A75B9A /* MainTabView.swift in Sources */,
+				G1H2I3JM1A68108700A75B9A /* AuthView.swift in Sources */,
+				G1H2I3JO1A68108700A75B9A /* EmailConfirmationView.swift in Sources */,
+				G1H2I3JQ1A68108700A75B9A /* HomeView.swift in Sources */,
+				G1H2I3JS1A68108700A75B9A /* RecordingsListView.swift in Sources */,
+				G1H2I3JU1A68108700A75B9A /* RecordingView.swift in Sources */,
+				G1H2I3JW1A68108700A75B9A /* TranscriptView.swift in Sources */,
+				G1H2I3JY1A68108700A75B9A /* WaveformVisualizerView.swift in Sources */,
+				G1H2I3K01A68108700A75B9A /* ProfileView.swift in Sources */,
+				G1H2I3K21A68108700A75B9A /* ExportView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		G1H2I3KQ1A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = AINoteTaker/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.ainotetaker";
+				PRODUCT_NAME = AINoteTaker;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		G1H2I3KR1A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = AINoteTaker/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourcompany.ainotetaker";
+				PRODUCT_NAME = AINoteTaker;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		G1H2I3KS1A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		G1H2I3KT1A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+				);
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		G1H2I3KL1A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "AINoteTaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G1H2I3KQ1A680F5B00A75B9A /* Debug */,
+				G1H2I3KR1A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		G1H2I3KP1A601CBA00E9B192 /* Build configuration list for PBXProject "AINoteTaker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				G1H2I3KS1A601CBA00E9B192 /* Debug */,
+				G1H2I3KT1A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = G1H2I3KO1A601CBA00E9B192 /* Project object */;
+}

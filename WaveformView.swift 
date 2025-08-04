@@ -1,0 +1,12 @@
+struct WaveformView: View {
+    let data: [Float]
+    
+    var body: some View {
+        HStack(spacing: 2) {
+            ForEach(0..<min(data.count, 30), id: \.self) { index in
+                Capsule()
+                    .frame(width: 2, height: CGFloat(data[index]) * 30)
+            }
+        }
+    }
+}
